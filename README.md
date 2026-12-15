@@ -204,7 +204,7 @@ For a deeper technical description, see [`docs/architecture.md`](https://raw.git
 | Mean concept coverage | **0.944** |
 | Relevant answers | **1.000** |
 | FR/EN expected-source recall | **1.000 / 1.000** |
-| Automated tests | **611 passing** |
+| Automated tests | **635 passing** |
 
 > Evaluation results are measured on small, curated datasets designed for regression testing and architecture validation. They are not general real-world accuracy guarantees.
 
